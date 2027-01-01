@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lower molded skirt shadow (3D key depth) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="9dp" />
+            <solid android:color="#0C0E12" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#3B414F" />
+        </shape>
+    </item>
+    <!-- Raised dark anodized keycap face -->
+    <item
+        android:bottom="3.5dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="7.5dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#1D2027"
+                android:startColor="#303541"
+                android:type="linear" />
+            <stroke
+                android:width="0.75dp"
+                android:color="#38FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

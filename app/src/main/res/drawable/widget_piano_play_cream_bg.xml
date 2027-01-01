@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lower ivory skirt shadow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="9dp" />
+            <solid android:color="#9B9486" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#55FFFFFF" />
+        </shape>
+    </item>
+    <!-- Raised cream mechanical PLAY keycap matching TD-01 hardware -->
+    <item
+        android:bottom="3.5dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="7.5dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#D9D3C7"
+                android:startColor="#F7F3EA"
+                android:type="linear" />
+            <stroke
+                android:width="0.75dp"
+                android:color="#CCFFFFFF" />
+        </shape>
+    </item>
+</layer-list>

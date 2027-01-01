@@ -1,0 +1,8 @@
+{
+  "name": "Cassette Player",
+  "description": "Minimalist tactile cassette music player with live audio level \u0026 bass/FX visualizer, stacked cassette queue, custom playlists, and lock screen media controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer anodized chassis bezel -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="270"
+                android:centerColor="#1A1D24"
+                android:endColor="#101216"
+                android:startColor="#292E38"
+                android:type="linear" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#495163" />
+        </shape>
+    </item>
+    <!-- Crisp inner recessed groove highlight -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18.5dp" />
+            <stroke
+                android:width="0.75dp"
+                android:color="#2EFFFFFF" />
+        </shape>
+    </item>
+</layer-list>
